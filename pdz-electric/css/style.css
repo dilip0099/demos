@@ -1,0 +1,132 @@
+:root{--sky:#235ca6;--blue:#1f4fa3;--navy:#10254a;--amber:#f5b546;--steel:#c6cdd2;--steel-d:#8e989f;--paper:#fbfbf8;--pad:clamp(20px,5vw,72px);--cond:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 18px/1.55 "Sofia Sans",Arial,sans-serif;color:var(--navy);background:#fff}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}
+ul{list-style:none}
+img{display:block;max-width:100%;height:auto}
+h1,h2{font-family:var(--cond);font-weight:800;line-height:.95;letter-spacing:-.005em;text-wrap:balance}
+h2{font-size:clamp(46px,5.6vw,80px)}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:2px}
+section[id]{scroll-margin-top:76px}
+:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+.hero :focus-visible,.quote :focus-visible{outline-color:#fff}
+.demo-banner{background:var(--navy);color:#fff;font-size:14px;line-height:1.35;text-align:center;padding:8px 16px}
+.skip{position:absolute;left:-999px;background:#fff;padding:10px;z-index:20}.skip:focus{left:8px;top:8px}
+.placeholder{background:#fff0c9;color:#4d3600;padding:1px 6px;font-size:16px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 22px;font:700 18px/1.2 "Sofia Sans",Arial,sans-serif;text-decoration:none;border:2px solid transparent;border-radius:4px;cursor:pointer}
+.btn-amber{background:var(--amber);color:var(--navy)}.btn-amber:hover{background:#ffc763}
+.btn-blue{background:var(--blue);color:#fff}.btn-blue:hover{background:#173e84}
+.btn-line{border-color:#fff;color:#fff}.btn-line:hover{background:#fff;color:var(--navy)}
+
+.site-head{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:28px;background:#fff;padding:10px var(--pad);flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--blue);font:800 29px/1 var(--cond);margin-right:auto}
+.logo span{text-transform:uppercase}
+.site-head nav{display:flex;gap:26px}
+.site-head nav a{text-decoration:none;font-weight:600;padding:8px 0}.site-head nav a:hover{text-decoration:underline}
+.head-call{font:800 30px/1 var(--cond);color:var(--blue);text-decoration:none}
+.menu-btn{display:none;font:600 17px "Sofia Sans",Arial,sans-serif;color:var(--navy);background:none;border:2px solid var(--navy);border-radius:4px;min-height:44px;padding:0 14px}
+
+.hero{position:relative;background:var(--sky);color:#fff}
+.hero img{width:100%}
+.hero-copy{position:absolute;z-index:1;top:clamp(36px,4.2vw,68px);left:var(--pad);width:min(62vw,860px)}
+h1{font-size:clamp(52px,6.3vw,100px);max-width:11.5em}
+.hero-copy p{max-width:33em;margin:16px 0 22px;font-size:19px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+
+.panel-sec{display:grid;grid-template-columns:minmax(0,640px) minmax(0,1fr);gap:clamp(40px,6vw,96px);padding:0 var(--pad) clamp(72px,8vw,120px);align-items:start}
+.panel{position:relative;z-index:2;margin-top:-64px;background:var(--steel);border:1px solid var(--steel-d);border-radius:8px;padding:18px 26px 26px;box-shadow:inset 0 2px 0 #e6eaed,inset 0 -3px 0 #a7b0b6}
+.panel-top{display:flex;justify-content:space-between;margin-bottom:10px}
+.panel-top i{width:14px;height:14px;border-radius:50%;background:linear-gradient(35deg,transparent 43%,#5c666d 43% 57%,transparent 57%),#dfe4e7;border:1px solid #7a858c}
+.rails{display:grid;grid-template-columns:1fr 1fr;background:#aeb7bd;border:1px solid var(--steel-d);padding:12px 0;gap:4px}
+.rail h3{font:700 17px/1.2 "Sofia Sans",Arial,sans-serif;padding:0 12px 8px}
+.rail-l h3{text-align:right;padding-right:96px}.rail-r h3{padding-left:96px;white-space:nowrap}
+.rail button{display:flex;width:100%;align-items:stretch;min-height:58px;margin:0 0 4px;padding:0;border:0;background:none;font:700 23px/1 var(--cond);color:var(--navy);cursor:pointer;text-align:left}
+.rail button span{flex:1;min-width:0;display:flex;align-items:center;background:var(--paper);padding:6px 12px}
+.rail-l button span{justify-content:flex-end;text-align:right}
+.rail button i{position:relative;flex:0 0 84px;background:#262b30}
+.rail button i::after{content:"";position:absolute;top:14px;bottom:14px;width:34px;background:#8b969e;border-radius:2px;transition:left .16s ease-out,background-color .16s}
+/* handles sit away from the center bus when off and throw toward it when on */
+.rail-l i::after{left:10px}.rail-l [aria-pressed=true] i::after{left:40px}
+.rail-r i::after{left:40px}.rail-r [aria-pressed=true] i::after{left:10px}
+.rail [aria-pressed=true] i::after{background:var(--amber)}
+.rail [aria-pressed=true] span{background:#ffe3ad}
+.rail button:hover span{background:#fff}.rail [aria-pressed=true]:hover span{background:#ffdc99}
+.rail button:focus-visible{outline-offset:-3px}
+.panel-foot{display:flex;gap:20px;align-items:center;justify-content:space-between;margin-top:18px}
+.panel-foot p{font-weight:600;line-height:1.35;flex:1}
+.panel-copy{order:2;padding-top:clamp(56px,6vw,96px);max-width:30em}
+.panel-copy p{margin-top:20px}
+
+.data{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,600px);background:var(--amber);align-items:stretch}
+.data img{order:2;width:100%;height:100%;object-fit:cover}
+.data-copy{padding:clamp(56px,7vw,104px) var(--pad)}
+.data-copy h2{max-width:9.5em}
+.data-copy p{margin-top:20px;max-width:34em}
+.data-copy ul{margin-top:20px;max-width:34em}
+.data-copy li{padding:12px 0;border-top:2px solid var(--navy);font-weight:600}
+
+.who{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);column-gap:clamp(40px,6vw,96px);padding:clamp(72px,8vw,120px) var(--pad)}
+.who h2{grid-column:1/-1;font:700 24px/1.2 "Sofia Sans",Arial,sans-serif;letter-spacing:0;margin-bottom:18px}
+.places li{font:800 clamp(48px,6.7vw,104px)/.95 var(--cond);color:var(--blue)}
+.who-copy img{margin-bottom:28px}
+.who dl{margin-top:28px}
+.who dl div{display:grid;grid-template-columns:6.5em 1fr;padding:14px 0;border-top:1px solid #b9c3d4}
+dt{font-weight:700}
+
+.quote{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px);gap:clamp(40px,6vw,96px);background:var(--sky);color:#fff;padding:clamp(64px,7vw,104px) var(--pad)}
+.quote-copy p{margin-top:14px;overflow-wrap:anywhere}
+.quote-copy .big-tel{font:800 clamp(56px,6vw,88px)/1 var(--cond);margin-top:24px}
+.quote-copy a[href^=mailto]{display:inline-block;padding:6px 0}
+.big-tel a{text-decoration:none}.big-tel a:hover{text-decoration:underline;text-decoration-thickness:4px}
+form{display:grid}
+label{font-weight:600;margin:0 0 6px}
+input,textarea{font:400 18px/1.4 "Sofia Sans",Arial,sans-serif;color:var(--navy);background:#fff;border:0;border-radius:4px;padding:13px 14px;margin-bottom:18px;width:100%}
+textarea{resize:vertical}
+form .btn{justify-self:start}
+.form-note{margin-top:14px}
+
+.foot{background:var(--navy);color:#d6deec;padding:36px var(--pad);font-size:16px}
+.foot p{max-width:70ch}.foot p+p{margin-top:8px}
+.stick{display:none}
+
+@media (max-width:1079px){
+  .site-head{gap:12px;padding-block:8px}
+  .menu-btn{display:block}
+  .site-head nav{display:none;order:9;flex-basis:100%;flex-direction:column;gap:0}
+  .site-head nav.open{display:flex}
+  .site-head nav a{padding:13px 0;border-top:1px solid #d5dbe4;font-size:19px}
+  .hero-copy{position:static;width:auto;padding:34px var(--pad) 26px}
+  .hero img{max-height:640px;object-fit:cover;object-position:50% 60%}
+  .panel-sec{grid-template-columns:1fr;gap:36px}
+  .panel-copy{order:0;padding-top:56px}
+  .panel{margin-top:0;max-width:640px}
+  .data{grid-template-columns:1fr}
+  .data img{order:0;max-height:420px}
+  .who{grid-template-columns:1fr;row-gap:36px}.who h2{margin-bottom:-18px}
+  .quote{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .head-call{display:none}
+  .logo svg{width:71px;height:38px}.logo{font-size:26px}
+  .hero-copy p{font-size:18px}
+  .hero-cta .btn{width:100%}
+  .panel{margin-inline:-8px;padding:12px 10px 16px}
+  .rail button{font-size:21px;min-height:60px}
+  .rail button span{padding:6px 8px}
+  .rail h3{font-size:16px}.rail-l h3{padding:0 60px 8px 0}.rail-r h3{padding:0 0 8px 60px;white-space:normal}
+  .rails{align-items:end}
+  .rail button i{flex-basis:52px}
+  .rail button i::after{width:22px;top:16px;bottom:16px}
+  .rail-l i::after{left:6px}.rail-l [aria-pressed=true] i::after{left:24px}
+  .rail-r i::after{left:24px}.rail-r [aria-pressed=true] i::after{left:6px}
+  .panel-foot{display:block;padding:0 6px}.panel-foot .btn{width:100%;margin-top:14px}
+  .who dl div{grid-template-columns:5.2em 1fr}
+  form .btn{width:100%}
+  .stick{position:fixed;inset:auto 0 0;z-index:12;display:grid;grid-template-columns:1.5fr 1fr;height:calc(60px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);background:var(--navy)}
+  .stick a{display:grid;place-items:center;font-weight:700;font-size:19px;text-decoration:none;color:#fff}
+  .stick a:first-child{background:var(--amber);color:var(--navy)}
+}
+@media (max-width:640px){.foot{padding-bottom:96px}}
+@media (max-width:350px){.rail button{font-size:18px}.rail button i{flex-basis:46px}.rail button i::after{width:18px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
